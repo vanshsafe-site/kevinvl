@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#161210" />
+
+    <title>Emotion Estate — Kevin's Cozy Cafe for Your Mind</title>
+    <meta name="description" content="Kevin, an on-device AI companion (universal CPU/WASM SmolLM2-135M cached locally) inside a cozy cafe with JPMR muscle relaxation, guided breathing, grounding, journaling, and ambient cafe sounds." />
+    <meta name="application-name" content="Emotion Estate" />
+    <meta name="apple-mobile-web-app-title" content="Emotion Estate" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="canonical" href="__SITE_URL__/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Emotion Estate" />
+    <meta property="og:title" content="Emotion Estate — Kevin's Cozy Cafe for Your Mind" />
+    <meta property="og:description" content="Kevin, an on-device AI companion (universal CPU/WASM SmolLM2-135M cached locally) with JPMR muscle relaxation, guided breathing, grounding, journaling, and cozy cafe sounds." />
+    <meta property="og:url" content="__SITE_URL__/" />
+    <meta property="og:image" content="__SITE_URL__/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The Emotion Estate name beside Kevin, a warm glowing sun avatar" />
+    <meta property="og:locale" content="en_US" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Emotion Estate — Kevin's Cozy Cafe for Your Mind" />
+    <meta name="twitter:description" content="Kevin, an on-device AI companion (universal CPU/WASM SmolLM2-135M cached locally) with JPMR muscle relaxation, guided breathing, grounding, journaling, and cozy cafe sounds." />
+    <meta name="twitter:image" content="__SITE_URL__/og-image.png" />
+    <meta name="twitter:image:alt" content="The Emotion Estate name beside Kevin, a warm glowing sun avatar" />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <!--JSON_LD-->
+
+    <style>
+      /* Critical styles for the pre-rendered content below, shown until the app loads. */
+      html, body { margin: 0; background: #161210; }
+      :root[data-theme="light"] body { background: #f6f1e8; }
+      .prerender { max-width: 640px; margin: 0 auto; padding: 12vh 24px 24px; font: 16px/1.6 system-ui, sans-serif; color: #f4ece1; }
+      :root[data-theme="light"] .prerender { color: #2c211a; }
+      .prerender h1 { font: 500 clamp(28px, 6vw, 40px)/1.15 Georgia, serif; margin: 0 0 14px; }
+      .prerender p, .prerender li { color: #a89a8b; }
+    </style>
+
+    <script>
+      // Apply the saved theme before first paint to avoid a flash.
+      try {
+        var s = JSON.parse(localStorage.getItem("kevin.settings.v2") || "{}");
+        var t = s.theme || "dark";
+        if (t === "system") t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <!-- Pre-rendered for search engines, link previews and slow connections. React replaces this on load. -->
+      <main class="prerender">
+        <h1>Emotion Estate — Kevin's cozy cafe for emotional wellbeing</h1>
+        <p>
+          Emotion Estate is an emotional-wellbeing cozy cafe web app with Kevin, an on-device AI companion running
+          directly in your browser using Transformers.js and the compact SmolLM2-135M-Instruct CPU/WASM model, plus
+          JPMR progressive muscle relaxation, journaling, grounding exercises, guided breathing, and ambient cafe
+          soundscapes. The model loads quietly in the background and saves in your browser cache for future visits.
+          No external AI API is used.
+        </p>
+        <ul>
+          <li>AI replies run locally on any device using SmolLM2-135M (CPU/WASM) with zero GPU detection delay.</li>
+          <li>Downloaded models are cached in your browser's Cache Storage and can be cleared in Settings.</li>
+          <li>Sign in with Google to enter; saved chats, journals, and settings sync to your Supabase account.</li>
+          <li>Guided JPMR muscle relaxation, body scan, 5 breathing rhythms, 5-4-3-2-1 grounding, gentle stretch, eye rest, and sleep shuffle.</li>
+          <li>Cozy cafe sound mixer with rain, lo-fi chords, fireplace crackle, and soft room ambience.</li>
+        </ul>
+        <p>Kevin is an AI, not a therapist or an emergency service. If you are in danger, contact your local emergency number or a crisis line.</p>
+        <noscript><p>Emotion Estate needs JavaScript to run the wellbeing tools and chat. Please enable JavaScript and reload.</p></noscript>
+      </main>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+{
+  "name": "emotion-estate",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Emotion Estate is an emotional-wellbeing cozy cafe web app with Kevin, a universal on-device CPU/WASM AI companion (SmolLM2-135M) cached in the browser.",
+  "license": "Apache-2.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "icons": "node scripts/generate-icons.cjs"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "4.0.1",
+    "@supabase/supabase-js": "^2.49.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11",
+    "sharp": "^0.33.5"
+  }
+}

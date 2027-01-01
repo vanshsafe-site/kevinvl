@@ -1,0 +1,26 @@
+[
+  {
+    "q": "What is Kevin?",
+    "a": "Kevin is the AI companion inside Emotion Estate. He runs locally right inside your browser using a small open-weight SmolLM2-135M model, listens patiently, and responds with warmth without judgment. He is an AI, not a person or a therapist."
+  },
+  {
+    "q": "Does Kevin work on all devices?",
+    "a": "Yes. Emotion Estate uses a single compact CPU/WebAssembly model (HuggingFaceTB/SmolLM2-135M-Instruct, ~140 MB) with no slow GPU detection step, so phones, tablets, and laptops can all run it reliably."
+  },
+  {
+    "q": "Are downloaded models saved in cache?",
+    "a": "Yes. Model weights are downloaded quietly in the background once from Hugging Face and stored in your browser's local Cache Storage (transformers-cache) so future visits load much faster without re-downloading. You can inspect cache size or clear cached files anytime in Settings."
+  },
+  {
+    "q": "Is my conversation sent to an external AI server?",
+    "a": "No. AI inference runs locally on your own device in a Web Worker — there is no Gemini API or external LLM backend. However, because Google Sign-In is required, saved chats, journal entries, and settings do sync to your Supabase account across devices."
+  },
+  {
+    "q": "Do I need an API key or account?",
+    "a": "No AI API key is needed. Sign in with Google to enter the cafe and sync your chats, journal, and settings across devices."
+  },
+  {
+    "q": "Can Kevin replace therapy or emergency help?",
+    "a": "No. Kevin is not a therapist, doctor or emergency service. If you are in danger or thinking about harming yourself, contact your local emergency number or a crisis line right away."
+  }
+]

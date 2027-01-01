@@ -1,0 +1,18 @@
+{
+  "name": "Emotion Estate — Kevin's Cafe",
+  "short_name": "Kevin's Cafe",
+  "description": "A cozy cafe wellbeing app with Kevin, a universal on-device CPU AI companion cached locally, plus JPMR muscle relaxation, breathing, grounding, journaling, and ambient cafe sounds.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#161210",
+  "theme_color": "#161210",
+  "categories": ["lifestyle", "health"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
